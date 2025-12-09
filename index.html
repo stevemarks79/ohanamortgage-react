@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="The ʻOhana Mortgage Team in Kapolei, Hawaii. We help families, veterans, and first-time buyers build wealth through real estate. No corporate nonsense." />
+    <meta name="keywords" content="Hawaii Mortgage, Kapolei Loan Officer, VA Loan Hawaii, Mortgage Broker Kapolei, Steve Marks NMLS" />
+    <title>ʻOhana Mortgage | Powered by Edge Home Finance</title>
+    <!-- We keep Tailwind CDN for simplicity in this Vibe Code setup, though typically you'd include it in package.json for production -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              'ohana-dark': '#0B1120', // Deep Navy/Black
+              'ohana-card': '#162032', // Slightly lighter navy for cards
+              'ohana-aqua': '#22d3ee', // Cyan-400
+              'ohana-purple': '#c084fc', // Purple-400
+              'ohana-pink': '#f472b6', // Pink-400
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Smooth scrolling for anchor links */
+      html {
+        scroll-behavior: smooth;
+      }
+      /* Custom scrollbar for dark theme */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0B1120;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #162032;
+        border-radius: 5px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #22d3ee;
+      }
+    </style>
+    <!-- JSON-LD Schema for AI Search Optimization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://ohanamortgage.netlify.app/#localbusiness",
+          "name": "ʻOhana Mortgage Team",
+          "image": "https://storage.googleapis.com/msgsndr/pu8w6RnWTzseSsdMoPnG/media/688301350e62fe32b3f56e5f.png",
+          "telephone": "(808) 555-0123",
+          "email": "aloha@ohanamortgage.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Kapolei",
+            "addressLocality": "Kapolei",
+            "addressRegion": "HI",
+            "postalCode": "96707",
+            "addressCountry": "US"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 21.3358,
+            "longitude": -158.0803
+          },
+          "url": "https://ohanamortgage.netlify.app",
+          "priceRange": "$$",
+          "founder": {
+            "@type": "Person",
+            "name": "Steve Marks",
+            "jobTitle": "Mortgage Broker",
+            "description": "NMLS #1683233"
+          },
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Edge Home Finance",
+            "description": "NMLS #891464"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can I buy a home in Hawaiʻi with $0 down payment?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes! If you are an eligible Veteran or active duty service member, the VA Loan offers 0% down payment. USDA loans in rural areas are also 0% down."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I'm self-employed. Is it harder to get a mortgage?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We specialize in self-employed borrowers using Bank Statement Loans, which use business deposits instead of tax returns to qualify."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between Pre-Qualification and Pre-Approval?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pre-Qualification is an estimate. Pre-Approval is a verified commitment after reviewing your documents, which sellers require to accept an offer."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "vite": "https://aistudiocdn.com/vite@^7.2.6",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/"
+  }
+}
+</script>
+</head>
+  <body class="bg-ohana-dark text-slate-200 antialiased selection:bg-ohana-pink selection:text-white">
+    <div id="root"></div>
+    <!-- This script tag is the ignition key that starts the React app -->
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
